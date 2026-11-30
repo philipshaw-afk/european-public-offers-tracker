@@ -5,8 +5,8 @@
       "co": "France",
       "c": "FR",
       "b": "NORTH ATLANTIC REFINING CORP",
-      "v": 444.015,
-      "p": 108.68,
+      "v": 1189.0,
+      "p": 97.6,
       "tp": "Mandatory",
       "at": "Friendly",
       "d": "28-May-2025",
@@ -181,26 +181,6 @@
       "sm": "17 Aug 2026"
     },
     {
-      "t": "LEXIBOOK LINGUISTIC ELECTRONIC SYSTEM SA",
-      "co": "France",
-      "c": "FR",
-      "b": "DOODLE SAS",
-      "v": 62.0,
-      "p": 37.93,
-      "tp": "Minority Bid",
-      "at": "Friendly",
-      "d": "5 June 2026",
-      "ec": "20 Nov 2026",
-      "reg": "No Referral",
-      "own": 78.84,
-      "irr": 8.89,
-      "acc": 0.0,
-      "xb": false,
-      "sd": "",
-      "od": "",
-      "sm": ""
-    },
-    {
       "t": "BANCA MONTE DEI PASCHI DI SIENA",
       "co": "Italy",
       "c": "IT",
@@ -210,7 +190,7 @@
       "tp": "Public Offer",
       "at": "Hostile",
       "d": "8 June 2026",
-      "ec": "31 December 2026",
+      "ec": "22 January 2027",
       "reg": "No Referral",
       "own": 0.07,
       "irr": 17.6,
@@ -250,7 +230,7 @@
       "tp": "MBO/MBI",
       "at": "Friendly",
       "d": "23 June 2026",
-      "ec": "27 November 2026",
+      "ec": "4 December 2026",
       "reg": "No Referral",
       "own": 0.0,
       "irr": 87.78,
@@ -259,26 +239,6 @@
       "sd": "",
       "od": "",
       "sm": ""
-    },
-    {
-      "t": "OCI NV",
-      "co": "Netherlands",
-      "c": "NL",
-      "b": "NNS HOLDING",
-      "v": 867.0,
-      "p": 12.32,
-      "tp": "Minority Bid",
-      "at": "Friendly",
-      "d": "24 June 2026",
-      "ec": "24 Nov 2026",
-      "reg": "No Referral",
-      "own": 58.28,
-      "irr": 0.0,
-      "acc": 0,
-      "xb": false,
-      "sd": "",
-      "od": "14 Sep 2026",
-      "sm": "30 Oct 2026"
     },
     {
       "t": "VALTECNE SPA",
@@ -650,9 +610,9 @@
       "tp": "Minority Bid",
       "at": "Friendly",
       "d": "17 September 2026",
-      "ec": "27 Nov 2026",
+      "ec": "11 Dec 2026",
       "reg": "No Referral",
-      "own": 82.6,
+      "own": 85.44,
       "irr": 0.0,
       "acc": 0,
       "xb": false,
@@ -674,7 +634,7 @@
       "reg": "No Referral",
       "own": 0.0,
       "irr": 0.0,
-      "acc": 50.0,
+      "acc": 0.0,
       "xb": false,
       "sd": "",
       "od": "23 Oct 2026",
@@ -733,7 +693,7 @@
       "ec": "30 May 2027",
       "reg": "No Referral",
       "own": 0.0,
-      "irr": 92.0,
+      "irr": 98.82,
       "acc": 90.0,
       "xb": false,
       "sd": "",
@@ -1039,6 +999,66 @@
       "sd": "",
       "od": "",
       "sm": ""
+    },
+    {
+      "t": "EURONEXT ATHENS HOLDING SA",
+      "co": "Greece",
+      "c": "GR",
+      "b": "EURONEXT NV",
+      "v": 570.0,
+      "p": -13.0,
+      "tp": "Minority Bid",
+      "at": "Friendly",
+      "d": "26 November 2026",
+      "ec": "31 March 2027",
+      "reg": "No Referral",
+      "own": 74.2,
+      "irr": 0.0,
+      "acc": 0,
+      "xb": false,
+      "sd": "",
+      "od": "",
+      "sm": ""
+    },
+    {
+      "t": "FIDIA SPA",
+      "co": "Italy",
+      "c": "IT",
+      "b": "CREATE CENTURY INVESTMENT (SHENZHEN)",
+      "v": 18.1,
+      "p": -13.7,
+      "tp": "Mandatory",
+      "at": "Friendly",
+      "d": "26 November 2026",
+      "ec": "",
+      "reg": "No Referral",
+      "own": 0.0,
+      "irr": 53.34,
+      "acc": 0,
+      "xb": false,
+      "sd": "",
+      "od": "",
+      "sm": ""
+    },
+    {
+      "t": "LUMIBIRD SA",
+      "co": "France",
+      "c": "FR",
+      "b": "THALES SA",
+      "v": 663.5,
+      "p": 22.6,
+      "tp": "Mandatory",
+      "at": "Friendly",
+      "d": "27 November 2026",
+      "ec": "31 Dec 2027",
+      "reg": "No Referral",
+      "own": 0.0,
+      "irr": 0.0,
+      "acc": 0,
+      "xb": false,
+      "sd": "",
+      "od": "",
+      "sm": ""
     }
   ],
   "multiples": {
@@ -1105,13 +1125,6 @@
       "ev_sales": 1.14,
       "pe": 35.23
     },
-    "LEXIBOOK LINGUISTIC ELECTRONIC SYSTEM SA": {
-      "consid": "Cash",
-      "sector": "Electronics",
-      "ev_ebitda": 6.88,
-      "ev_sales": 0.82,
-      "pe": 9.06
-    },
     "BANCA MONTE DEI PASCHI DI SIENA": {
       "consid": "Mixed",
       "sector": "Banks",
@@ -1131,13 +1144,6 @@
       "sector": "Leisure & Hotels",
       "ev_ebitda": null,
       "ev_sales": 4.03,
-      "pe": null
-    },
-    "OCI NV": {
-      "consid": "Cash",
-      "sector": "Chemicals",
-      "ev_ebitda": null,
-      "ev_sales": null,
       "pe": null
     },
     "VALTECNE SPA": {
@@ -1405,6 +1411,27 @@
       "ev_ebitda": 8.56,
       "ev_sales": 1.74,
       "pe": 140.22
+    },
+    "EURONEXT ATHENS HOLDING SA": {
+      "consid": "Shares",
+      "sector": "Financial Services",
+      "ev_ebitda": null,
+      "ev_sales": null,
+      "pe": null
+    },
+    "FIDIA SPA": {
+      "consid": "Cash",
+      "sector": "Engineering",
+      "ev_ebitda": null,
+      "ev_sales": null,
+      "pe": null
+    },
+    "LUMIBIRD SA": {
+      "consid": "Cash",
+      "sector": "Engineering",
+      "ev_ebitda": null,
+      "ev_sales": null,
+      "pe": null
     }
   }
 }
