@@ -1429,9 +1429,9 @@
     "LUMIBIRD SA": {
       "consid": "Cash",
       "sector": "Engineering",
-      "ev_ebitda": null,
-      "ev_sales": null,
-      "pe": null
+      "ev_ebitda": 16.88,
+      "ev_sales": 3.24,
+      "pe": 46.73
     }
   }
 }
