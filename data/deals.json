@@ -661,26 +661,6 @@
       "sm": "2 Dec 2026"
     },
     {
-      "t": "AKVA GROUP ASA",
-      "co": "Norway",
-      "c": "NO",
-      "b": "YANMAR HOLDINGS CO LTD",
-      "v": 543.0,
-      "p": 57.0,
-      "tp": "Public Offer",
-      "at": "Friendly",
-      "d": "2 October 2026",
-      "ec": "30 May 2027",
-      "reg": "No Referral",
-      "own": 0.0,
-      "irr": 98.82,
-      "acc": 90.0,
-      "xb": false,
-      "sd": "",
-      "od": "",
-      "sm": ""
-    },
-    {
       "t": "SCANA ASA",
       "co": "Norway",
       "c": "NO",
@@ -1272,13 +1252,6 @@
       "ev_ebitda": 18.7,
       "ev_sales": 15.3,
       "pe": null
-    },
-    "AKVA GROUP ASA": {
-      "consid": "Cash",
-      "sector": "Engineering",
-      "ev_ebitda": 12.93,
-      "ev_sales": 1.66,
-      "pe": 27.36
     },
     "SCANA ASA": {
       "consid": "Cash",
