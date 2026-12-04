@@ -141,26 +141,6 @@
       "sm": ""
     },
     {
-      "t": "AUSTRIACARD HOLDINGS AG",
-      "co": "Austria",
-      "c": "AT",
-      "b": "DAI NIPPON PRINTING",
-      "v": 386.0,
-      "p": 20.0,
-      "tp": "Public Offer",
-      "at": "Friendly",
-      "d": "13 May 2026",
-      "ec": "26 Nov 2026",
-      "reg": "No Referral",
-      "own": 0.0,
-      "irr": 74.6,
-      "acc": 75.0,
-      "xb": false,
-      "sd": "",
-      "od": "12 Jun 2026",
-      "sm": ""
-    },
-    {
       "t": "EVOKE PLC",
       "co": "Gibraltar",
       "c": "GI",
@@ -1019,6 +999,26 @@
       "sd": "",
       "od": "",
       "sm": ""
+    },
+    {
+      "t": "THEON INTERNATIONAL PLC",
+      "co": "Cyprus",
+      "c": "CY",
+      "b": "SAFRAN SA",
+      "v": 3647.0,
+      "p": 12.1,
+      "tp": "Mandatory",
+      "at": "Friendly",
+      "d": "3 December 2026",
+      "ec": "",
+      "reg": "No Referral",
+      "own": 0.0,
+      "irr": 70.1,
+      "acc": 0,
+      "xb": false,
+      "sd": "",
+      "od": "",
+      "sm": ""
     }
   ],
   "multiples": {
@@ -1070,13 +1070,6 @@
       "ev_ebitda": null,
       "ev_sales": null,
       "pe": 11.64
-    },
-    "AUSTRIACARD HOLDINGS AG": {
-      "consid": "Cash",
-      "sector": "I.T.",
-      "ev_ebitda": 9.11,
-      "ev_sales": 1.32,
-      "pe": 23.84
     },
     "EVOKE PLC": {
       "consid": "Shares",
@@ -1378,6 +1371,13 @@
       "ev_ebitda": 16.88,
       "ev_sales": 3.24,
       "pe": 46.73
+    },
+    "THEON INTERNATIONAL PLC": {
+      "consid": "Cash",
+      "sector": "Engineering",
+      "ev_ebitda": null,
+      "ev_sales": null,
+      "pe": null
     }
   }
 }
