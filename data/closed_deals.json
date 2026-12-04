@@ -190,5 +190,29 @@
     "sd": "",
     "ec": "26 Nov 2026",
     "closed": "2026-12-04"
+  },
+  {
+    "t": "IVECO GROUP NV",
+    "co": "Italy",
+    "c": "IT",
+    "b": "TATA MOTORS LIMITED",
+    "d": "30-Jul-2025",
+    "od": "4 Sep 2026",
+    "sm": "16 Oct 2026",
+    "sd": "30 Oct 2026",
+    "ec": "",
+    "closed": "2026-12-04"
+  },
+  {
+    "t": "FNAC DARTY SA",
+    "co": "France",
+    "c": "FR",
+    "b": "EP CORPORATE GROUP AS",
+    "d": "26-Jan-2026",
+    "od": "",
+    "sm": "",
+    "sd": "12 Nov 2026",
+    "ec": "25-Nov-2026",
+    "closed": "2026-12-04"
   }
 ]
