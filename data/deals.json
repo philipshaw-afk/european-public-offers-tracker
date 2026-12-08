@@ -201,26 +201,6 @@
       "sm": ""
     },
     {
-      "t": "VALTECNE SPA",
-      "co": "Italy",
-      "c": "IT",
-      "b": "G SQUARE",
-      "v": 73.0,
-      "p": 35.0,
-      "tp": "MBO/MBI",
-      "at": "Friendly",
-      "d": "26 June 2026",
-      "ec": "31 December 2026",
-      "reg": "No Referral",
-      "own": 0.0,
-      "irr": 82.0,
-      "acc": 0,
-      "xb": false,
-      "sd": "",
-      "od": "",
-      "sm": ""
-    },
-    {
       "t": "NAGARRO SE",
       "co": "Germany",
       "c": "DE",
@@ -1051,13 +1031,6 @@
       "ev_ebitda": null,
       "ev_sales": 4.03,
       "pe": null
-    },
-    "VALTECNE SPA": {
-      "consid": "Cash",
-      "sector": "Healthcare",
-      "ev_ebitda": 8.94,
-      "ev_sales": 2.02,
-      "pe": 21.71
     },
     "NAGARRO SE": {
       "consid": "Cash",
