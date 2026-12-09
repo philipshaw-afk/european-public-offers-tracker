@@ -226,5 +226,29 @@
     "sd": "",
     "ec": "",
     "closed": "2026-12-08"
+  },
+  {
+    "t": "COMMERZBANK AG",
+    "co": "Germany",
+    "c": "DE",
+    "b": "UNICREDIT SPA",
+    "d": "16 March 2026",
+    "od": "5 May 2026",
+    "sm": "4 May 2026",
+    "sd": "",
+    "ec": "",
+    "closed": "2026-12-09"
+  },
+  {
+    "t": "VOYAGEURS DU MONDE",
+    "co": "France",
+    "c": "FR",
+    "b": "AVANTAGE SA",
+    "d": "6 July 2026",
+    "od": "",
+    "sm": "",
+    "sd": "",
+    "ec": "",
+    "closed": "2026-12-09"
   }
 ]
