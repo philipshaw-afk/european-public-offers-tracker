@@ -81,26 +81,6 @@
       "sm": ""
     },
     {
-      "t": "COMMERZBANK AG",
-      "co": "Germany",
-      "c": "DE",
-      "b": "UNICREDIT SPA",
-      "v": 34135.9,
-      "p": 4.11,
-      "tp": "Public Offer",
-      "at": "Hostile",
-      "d": "16 March 2026",
-      "ec": "30 June 2027",
-      "reg": "No Referral",
-      "own": 26.77,
-      "irr": 20.82,
-      "acc": 0,
-      "xb": false,
-      "sd": "",
-      "od": "5 May 2026",
-      "sm": "4 May 2026"
-    },
-    {
       "t": "ADDIKO BANK AG",
       "co": "Austria",
       "c": "AT",
@@ -254,26 +234,6 @@
       "reg": "No Referral",
       "own": 0.0,
       "irr": 35.51,
-      "acc": 0,
-      "xb": false,
-      "sd": "",
-      "od": "",
-      "sm": ""
-    },
-    {
-      "t": "VOYAGEURS DU MONDE",
-      "co": "France",
-      "c": "FR",
-      "b": "AVANTAGE SA",
-      "v": 807.0,
-      "p": 23.7,
-      "tp": "Minority Bid",
-      "at": "Friendly",
-      "d": "6 July 2026",
-      "ec": "31 December 2026",
-      "reg": "No Referral",
-      "own": 62.24,
-      "irr": 24.2,
       "acc": 0,
       "xb": false,
       "sd": "",
@@ -990,13 +950,6 @@
       "ev_sales": null,
       "pe": null
     },
-    "COMMERZBANK AG": {
-      "consid": "Shares",
-      "sector": "Banks",
-      "ev_ebitda": null,
-      "ev_sales": null,
-      "pe": null
-    },
     "ADDIKO BANK AG": {
       "consid": "Cash",
       "sector": "Banks",
@@ -1052,13 +1005,6 @@
       "ev_ebitda": 37.75,
       "ev_sales": 8.15,
       "pe": null
-    },
-    "VOYAGEURS DU MONDE": {
-      "consid": "Cash",
-      "sector": "Leisure & Hotels",
-      "ev_ebitda": 8.31,
-      "ev_sales": 0.77,
-      "pe": 16.66
     },
     "BAHNHOF AB": {
       "consid": "Cash",
