@@ -510,7 +510,7 @@
       "tp": "Public Offer",
       "at": "Friendly",
       "d": "21 September 2026",
-      "ec": "4 December 2026",
+      "ec": "23 December 2026",
       "reg": "No Referral",
       "own": 0.0,
       "irr": 0.0,
@@ -919,6 +919,26 @@
       "sd": "",
       "od": "",
       "sm": ""
+    },
+    {
+      "t": "STRÖER SE & CO. KGAA",
+      "co": "Germany",
+      "c": "DE",
+      "b": "I SQUARED CAPITAL / INFRAVIA CAPITAL PARTNERS",
+      "v": 2500.0,
+      "p": 39.0,
+      "tp": "Public Offer",
+      "at": "Friendly",
+      "d": "9 December 2026",
+      "ec": "30 June 2027",
+      "reg": "No Referral",
+      "own": 0.0,
+      "irr": 44.37,
+      "acc": 65.0,
+      "xb": false,
+      "sd": "",
+      "od": "",
+      "sm": ""
     }
   ],
   "multiples": {
@@ -1243,6 +1263,13 @@
       "ev_ebitda": null,
       "ev_sales": null,
       "pe": null
+    },
+    "STRÖER SE & CO. KGAA": {
+      "consid": "Cash",
+      "sector": "Media",
+      "ev_ebitda": 6.74,
+      "ev_sales": 1.98,
+      "pe": 20.56
     }
   }
 }
