@@ -1,5 +1,13 @@
 [
   {
+    "co": "France",
+    "c": "FR",
+    "name": "Métropole Télévision SA (M6)",
+    "status": "Confirmed",
+    "first": "9 December 2026",
+    "latest": "9 Dec 2026 — TF1 and Bouygues entered exclusive negotiations with RTL Group to acquire Métropole Télévision (M6). The sale agreement is expected in Q1 2027. The purchase of RTL’s 49.5% stake is expected by end-Q2 2028, followed by a mandatory offer for the remaining shares. (Joint announcement)"
+  },
+  {
     "co": "Germany",
     "c": "DE",
     "name": "Uniper SE",
@@ -110,14 +118,6 @@
     "status": "Speculation",
     "first": "26 November 2026",
     "latest": "27 Nov 2026 — Parent Acciona reportedly considered a merger with its listed renewables subsidiary after the third-party sale process failed. (Bloomberg)"
-  },
-  {
-    "co": "Germany",
-    "c": "DE",
-    "name": "Ströer SE & Co. KGaA",
-    "status": "Speculation",
-    "first": "26 November 2026",
-    "latest": "27 Nov 2026 — I Squared Capital reportedly revived advanced takeover talks with Ströer. (Reuters)"
   },
   {
     "co": "Norway",
