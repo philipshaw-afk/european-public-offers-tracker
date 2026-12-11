@@ -381,26 +381,6 @@
       "sm": ""
     },
     {
-      "t": "TRADELAB SPA",
-      "co": "Italy",
-      "c": "IT",
-      "b": "METRIKS AI SPA",
-      "v": 11.6,
-      "p": -14.67,
-      "tp": "Public Offer",
-      "at": "Hostile",
-      "d": "29 July 2026",
-      "ec": "31 December 2026",
-      "reg": "No Referral",
-      "own": 0.0,
-      "irr": 0.0,
-      "acc": 51.0,
-      "xb": false,
-      "sd": "",
-      "od": "1 Oct 2026",
-      "sm": "2 Sep 2026"
-    },
-    {
       "t": "ZABKA GROUP SA",
       "co": "Luxembourg",
       "c": "LU",
@@ -717,7 +697,7 @@
       "acc": 90.0,
       "xb": false,
       "sd": "29 Dec 2026",
-      "od": "",
+      "od": "19 Nov 2026",
       "sm": ""
     },
     {
@@ -939,6 +919,26 @@
       "sd": "",
       "od": "",
       "sm": ""
+    },
+    {
+      "t": "METROPOLE TELEVISION SA (M6)",
+      "co": "France",
+      "c": "FR",
+      "b": "BOUYGUES SA & TF1 SA",
+      "v": 1847.0,
+      "p": 15.43,
+      "tp": "Mandatory",
+      "at": "Friendly",
+      "d": "9 December 2026",
+      "ec": "30 June 2028",
+      "reg": "No Referral",
+      "own": 0.0,
+      "irr": 49.5,
+      "acc": 0,
+      "xb": false,
+      "sd": "",
+      "od": "",
+      "sm": ""
     }
   ],
   "multiples": {
@@ -1074,13 +1074,6 @@
       "ev_ebitda": 7.09,
       "ev_sales": 1.27,
       "pe": 14.07
-    },
-    "TRADELAB SPA": {
-      "consid": "Shares",
-      "sector": "Support Services",
-      "ev_ebitda": 14.7,
-      "ev_sales": 1.85,
-      "pe": 43.24
     },
     "ZABKA GROUP SA": {
       "consid": "Cash",
@@ -1270,6 +1263,13 @@
       "ev_ebitda": 6.74,
       "ev_sales": 1.98,
       "pe": 20.56
+    },
+    "METROPOLE TELEVISION SA (M6)": {
+      "consid": "Mixed",
+      "sector": "Media",
+      "ev_ebitda": 7.94,
+      "ev_sales": 1.52,
+      "pe": 18.38
     }
   }
 }
