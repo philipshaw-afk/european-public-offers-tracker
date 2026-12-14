@@ -1,19 +1,11 @@
 [
   {
-    "co": "France",
-    "c": "FR",
-    "name": "Métropole Télévision SA (M6)",
-    "status": "Confirmed",
-    "first": "9 December 2026",
-    "latest": "9 Dec 2026 — TF1 and Bouygues entered exclusive negotiations with RTL Group to acquire Métropole Télévision (M6). The sale agreement is expected in Q1 2027. The purchase of RTL’s 49.5% stake is expected by end-Q2 2028, followed by a mandatory offer for the remaining shares. (Joint announcement)"
-  },
-  {
     "co": "Germany",
     "c": "DE",
     "name": "Uniper SE",
     "status": "Speculation",
     "first": "7 October 2026",
-    "latest": "1 Dec 2026 — Equinor, Centrica and Brookfield/CPP Investments were reported as finalists for a 75% stake. Binding bids are reportedly due in February 2027. (Bloomberg report)"
+    "latest": "1 Dec 2026 — Equinor, Centrica and Brookfield/CPP Investments were reported as finalists for a 75% stake. Binding bids are reportedly due in February 2027. (Bloomberg)"
   },
   {
     "co": "Sweden",
@@ -37,15 +29,7 @@
     "name": "Criteo SA",
     "status": "Speculation",
     "first": "6 July 2026",
-    "latest": "17 Nov 2026 — AppLovin was reportedly among parties in talks. Criteo hired an adviser after the earlier Vista Equity/Quinti approach. (Reuters)"
-  },
-  {
-    "co": "France",
-    "c": "FR",
-    "name": "VusionGroup SA",
-    "status": "Unverified",
-    "first": "5 August 2026",
-    "latest": "5 Aug 2026 — Preliminary buyer soundings were reported. No public bid or outcome found through 4 Dec. (Bloomberg)"
+    "latest": "17 Nov 2026 — AppLovin was reportedly among the parties in talks. Criteo hired an adviser after the earlier approach from Vista Equity Partners and Quinti Capital."
   },
   {
     "co": "Spain",
@@ -53,7 +37,7 @@
     "name": "Promotora de Informaciones SA (Prisa)",
     "status": "Speculation",
     "first": "4 December 2026",
-    "latest": "4 Dec 2026 — Joseph Oughourlian reportedly secured the Partido Popular’s backing to sell his Prisa stake to an unnamed foreign investor in the coming months. (Vozpópuli)"
+    "latest": "4 Dec 2026 — Joseph Oughourlian reportedly secured the Partido Popular’s backing to sell Amber Capital’s stake in Prisa. Vivendi was named as a possible buyer. (Vozpópuli)"
   },
   {
     "co": "Switzerland",
@@ -77,39 +61,7 @@
     "name": "Mediobanca",
     "status": "Confirmed",
     "first": "3 November 2026",
-    "latest": "Intesa’s mandatory Mediobanca offer is conditional on completion of its MPS offer and applicable requirements. MPS acceptances close 22 Jan 2027 unless extended. (Intesa, Timetable)"
-  },
-  {
-    "co": "Italy",
-    "c": "IT",
-    "name": "Nexi SpA",
-    "status": "Dormant",
-    "first": "28 April 2026",
-    "latest": "CDP announced plans to lift its stake to 29.9%. Its CEO said in June that he had seen no indication of CVC interest beyond press coverage. (CDP, CEO remarks)"
-  },
-  {
-    "co": "Spain",
-    "c": "ES",
-    "name": "HBX International Plc",
-    "status": "Unverified",
-    "first": "28 April 2026",
-    "latest": "April reporting described exploratory soundings by banks on behalf of potential buyers. No public bid or outcome found through 4 Dec. (El Confidencial)"
-  },
-  {
-    "co": "Spain",
-    "c": "ES",
-    "name": "Cellnex SA",
-    "status": "Dormant",
-    "first": "27 July 2026",
-    "latest": "Reported DigitalBridge/Deutsche Telekom talks stayed at an early stage. In November the Cellnex CEO still described a take-private as a rumour. (Reuters, Earnings call)"
-  },
-  {
-    "co": "Netherlands",
-    "c": "NL",
-    "name": "Universal Music Group NV",
-    "status": "Dormant",
-    "first": "26 October 2026",
-    "latest": "26 Oct 2026 — Earlier Apollo, TPG and Blackstone talks had not progressed. UMG had not launched a sale process. (Reuters)"
+    "latest": "10 Nov 2026 — Intesa’s mandatory offer depends on completion of its offer for MPS and applicable requirements. Initial MPS acceptances close on 22 Jan 2027 and payment is scheduled for 29 Jan, subject to any extension. (Intesa offer document)"
   },
   {
     "co": "Spain",
@@ -117,15 +69,7 @@
     "name": "Corporación Acciona Energías Renovables SA",
     "status": "Speculation",
     "first": "26 November 2026",
-    "latest": "27 Nov 2026 — Parent Acciona reportedly considered a merger with its listed renewables subsidiary after the third-party sale process failed. (Bloomberg)"
-  },
-  {
-    "co": "Norway",
-    "c": "NO",
-    "name": "Norse Atlantic ASA",
-    "status": "Confirmed",
-    "first": "25 November 2026",
-    "latest": "25 Nov 2026 — Norse confirmed discussions about a potential takeover as part of its strategic review and was also seeking short-term financing. (Company)"
+    "latest": "26 Nov 2026 — Parent Acciona reportedly considered a merger with its listed renewables subsidiary after the third-party sale process failed. (Bloomberg)"
   },
   {
     "co": "France",
@@ -141,15 +85,7 @@
     "name": "flatexDEGIRO SE",
     "status": "Watch",
     "first": "24 November 2026",
-    "latest": "24 Nov 2026 — PrimeStone Capital (c.1.5%) urged the boards to launch a formal strategic review and sound out potential strategic and financial partners. PrimeStone valued the shares at more than €40 each. (PrimeStone)"
-  },
-  {
-    "co": "France",
-    "c": "FR",
-    "name": "Wallix Group SA",
-    "status": "Unverified",
-    "first": "24 June 2026",
-    "latest": "June reporting named Thierry Dassault, Thales and Palo Alto Networks. No public bid, confirmation or withdrawal found through 4 Dec. (Share Talk)"
+    "latest": "4 Dec 2026 — Founder and major shareholder Bernd Förtsch reportedly opposed PrimeStone’s call to explore a sale. No bidder or sale process has been announced. (WirtschaftsWoche)"
   },
   {
     "co": "Switzerland",
@@ -173,7 +109,7 @@
     "name": "Banque Internationale à Luxembourg SA",
     "status": "Speculation",
     "first": "20 September 2026",
-    "latest": "Legend was reported to be seeking a buyer for its 90% stake. Luxembourg said it would retain its 10%. No public outcome found. (RTL)"
+    "latest": "20 Sep 2026 — Legend was reported to be seeking a buyer for its 90% stake. Luxembourg said it would retain its 10%. No public outcome found. (Financial Times, RTL)"
   },
   {
     "co": "Italy",
@@ -181,7 +117,7 @@
     "name": "Banco BPM SpA",
     "status": "Confirmed",
     "first": "15 September 2026",
-    "latest": "12 Nov 2026 — Banco BPM authorised talks on a merger with Crédit Agricole Italia. MPS’s separate offer lapsed on 29 Oct. (Banco BPM, MPS)"
+    "latest": "4 Dec 2026 — Chair Massimo Tononi reportedly said CEO Giuseppe Castagna had a board mandate to negotiate a possible merger with Crédit Agricole Italia. MPS’s separate bid lapsed in October. (Radiocor)"
   },
   {
     "co": "Denmark",
@@ -198,6 +134,14 @@
     "status": "Watch",
     "first": "13 July 2026",
     "latest": "13 Jul 2026 — Canadian party’s non-binding €7.98–€9.12 approach was subject to due diligence. No later outcome found. The separate Resilience offer lapsed. (Approach, Tender outcome)"
+  },
+  {
+    "co": "Italy",
+    "c": "IT",
+    "name": "BFF Bank SpA",
+    "status": "Confirmed",
+    "first": "12 September 2026",
+    "latest": "2 Dec 2026 — BFF confirmed on 1 Dec that Cerberus exclusivity had expired and talks continued on a non-exclusive basis. It was subsequently reported that a break-up involving Italian banks was back under discussion. (BFF Bank, Milano Finanza)"
   },
   {
     "co": "Norway",
