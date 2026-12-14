@@ -1,116 +1,92 @@
 [
   {
+    "d": "10 December 2026",
+    "c": "LU",
+    "t": "Żabka Group SA",
+    "x": "Couche-Tard confirmed settlement, acquiring 95.58% of Żabka at PLN 32."
+  },
+  {
+    "d": "10 December 2026",
+    "c": "ES",
+    "t": "Atom Hoteles SOCIMI SA",
+    "x": "Acceptances represented 45.45% of share capital. Settlement is scheduled for 18 December."
+  },
+  {
+    "d": "10 December 2026",
+    "c": "IT",
+    "t": "Pininfarina SpA",
+    "x": "PF Holdings secured Golden Power clearance, projecting 97.953% after settlement."
+  },
+  {
+    "d": "10 December 2026",
+    "c": "IT",
+    "t": "Avio SpA",
+    "x": "Leonardo’s board approved a potential Avio stake increase to 29.9%."
+  },
+  {
     "d": "9 December 2026",
     "c": "SE",
     "t": "Egetis Therapeutics AB",
-    "x": "ANI confirmed all regulatory conditions for Egetis’ offer were satisfied."
+    "x": "ANI satisfied all regulatory conditions for its offer for Egetis."
   },
   {
     "d": "9 December 2026",
     "c": "DE",
     "t": "Ströer SE & Co. KGaA",
-    "x": "Lighthouse BidCo announced a €44.75 cash offer for Ströer shares"
+    "x": "Lighthouse BidCo announced a €44.75 cash offer for Ströer shares."
   },
   {
     "d": "9 December 2026",
     "c": "DE",
-    "t": "Berentzen-Gruppe Aktiengesellschaft",
-    "x": "Sazerac secured approximately 82%. The unconditional offer’s additional acceptance period ends on 23 December 2026"
+    "t": "Berentzen-Gruppe AG",
+    "x": "Sazerac secured approximately 82%. Additional acceptance period closes 23 December."
+  },
+  {
+    "d": "9 December 2026",
+    "c": "NO",
+    "t": "BlueNord ASA",
+    "x": "European Commission cleared Vår Energi’s proposed acquisition of BlueNord ASA."
+  },
+  {
+    "d": "9 December 2026",
+    "c": "FR",
+    "t": "Métropole Télévision SA (M6)",
+    "x": "TF1 and Bouygues announced proposed M6 acquisition and mandatory offer."
   },
   {
     "d": "8 December 2026",
     "c": "NO",
     "t": "Scana ASA",
-    "x": "Rieber’s mandatory offer settled, taking its Scana stake to 40.6%"
+    "x": "Rieber’s mandatory offer settled, taking its Scana stake to 40.6%."
+  },
+  {
+    "d": "8 December 2026",
+    "c": "SE",
+    "t": "Bahnhof AB",
+    "x": "Telenor expects 95.8% ownership. Bahnhof’s acceptance period ends 18 December."
+  },
+  {
+    "d": "8 December 2026",
+    "c": "IT",
+    "t": "Banca Monte dei Paschi di Siena",
+    "x": "Intesa raised cash consideration to €1.55 conditional on reaching 90%."
+  },
+  {
+    "d": "7 December 2026",
+    "c": "SE",
+    "t": "Pricer AB",
+    "x": "Vusion published its Pricer offer document. Acceptances close 5 January."
   },
   {
     "d": "4 December 2026",
     "c": "IT",
     "t": "TradeLab SpA",
-    "x": "Final offer results put Metriks AI’s stake in TradeLab at 8.73% upon settlement, following the waiver of the 51% acceptance threshold. TradeLab was to remain listed."
+    "x": "Final results put Metriks at 8.73%. TradeLab will remain listed."
   },
   {
     "d": "4 December 2026",
     "c": "FR",
     "t": "Voyageurs du Monde SA",
-    "x": "Final results confirm Avantage at 96.71%; compulsory acquisition scheduled for 24 December, followed by delisting."
-  },
-  {
-    "d": "4 December 2026",
-    "c": "CH",
-    "t": "Meier Tobler Group AG",
-    "x": "Definitive interim results confirmed Ahlsell’s 91.72% interest including tendered shares. The additional acceptance period runs from 7 to 18 December, with settlement expected in Q1 2027."
-  },
-  {
-    "d": "3 December 2026",
-    "c": "DE",
-    "t": "Commerzbank AG",
-    "x": "UniCredit’s exchange offer for Commerzbank settled on 3 December 2026."
-  },
-  {
-    "d": "3 December 2026",
-    "c": "CY",
-    "t": "Theon International Plc",
-    "x": "Safran agrees to acquire a 70.1% stake in Theon for €47.00 per share in cash and will launch a mandatory offer for the remaining shares at the same price."
-  },
-  {
-    "d": "2 December 2026",
-    "c": "GI",
-    "t": "Evoke Plc",
-    "x": "Regulatory conditions satisfied or waived, with completion expected 1 January."
-  },
-  {
-    "d": "2 December 2026",
-    "c": "ES",
-    "t": "Azkoyen SA",
-    "x": "Azkoyen’s board unanimously backed Ohmnia’s cash offer."
-  },
-  {
-    "d": "2 December 2026",
-    "c": "NO",
-    "t": "AKVA group ASA",
-    "x": "Pontos Bidco completed its offer, securing 98.83% of AKVA’s shares."
-  },
-  {
-    "d": "2 December 2026",
-    "c": "IT",
-    "t": "Banca Monte dei Paschi di Siena",
-    "x": "The Italian competition authority (AGCM) cleared Intesa Sanpaolo's offer subject to conditions, including branch disposals."
-  },
-  {
-    "d": "1 December 2026",
-    "c": "AT",
-    "t": "Austriacard Holdings AG",
-    "x": "Acceptances reached 98.2%, with final settlement scheduled for 9 December."
-  },
-  {
-    "d": "1 December 2026",
-    "c": "IT",
-    "t": "Avio SpA",
-    "x": "Iceye is reported to be open to Leonardo or another state-backed investor staying in Avio to win government approval (Reuters)."
-  },
-  {
-    "d": "30 November 2026",
-    "c": "ES",
-    "t": "Cirsa Enterprises SA",
-    "x": "Cirsa shareholders approved the Lottomatica merger and €1.56-per-share extraordinary dividend."
-  },
-  {
-    "d": "30 November 2026",
-    "c": "IT",
-    "t": "Valtecne SpA",
-    "x": "Final results confirm ValBlue BidCo at 98.65%; squeeze-out under way, delisting from 11 December."
-  },
-  {
-    "d": "27 November 2026",
-    "c": "DE",
-    "t": "Delivery Hero SE",
-    "x": "Uber secured 87.13% of Delivery Hero, pending required regulatory clearances."
-  },
-  {
-    "d": "27 November 2026",
-    "c": "IT",
-    "t": "Pininfarina SpA",
-    "x": "PF Holdings extends the acceptance period to 11 December; acceptances about 85.4%."
+    "x": "Avantage reached 96.71%. Compulsory acquisition is scheduled for 24 December."
   }
 ]
