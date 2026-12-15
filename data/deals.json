@@ -899,6 +899,26 @@
       "sd": "",
       "od": "",
       "sm": ""
+    },
+    {
+      "t": "EDIL SAN FELICE SPA",
+      "co": "Italy",
+      "c": "IT",
+      "b": "FONDO ITALIANO D'INVESTIMENTO SGR SPA (FICC II)",
+      "v": 85.0,
+      "p": 10.0,
+      "tp": "Mandatory",
+      "at": "Friendly",
+      "d": "12 December 2026",
+      "ec": "",
+      "reg": "No Referral",
+      "own": 0.0,
+      "irr": 76.79,
+      "acc": 0,
+      "xb": false,
+      "sd": "",
+      "od": "",
+      "sm": ""
     }
   ],
   "multiples": {
@@ -1216,6 +1236,13 @@
       "ev_ebitda": 7.94,
       "ev_sales": 1.52,
       "pe": 18.38
+    },
+    "EDIL SAN FELICE SPA": {
+      "consid": "Cash",
+      "sector": "Building & Construction",
+      "ev_ebitda": null,
+      "ev_sales": null,
+      "pe": null
     }
   }
 }
