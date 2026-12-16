@@ -850,7 +850,7 @@
       "tp": "Mandatory",
       "at": "Friendly",
       "d": "3 December 2026",
-      "ec": "30 June 2027",
+      "ec": "31 December 2027",
       "reg": "No Referral",
       "own": 0.0,
       "irr": 70.1,
@@ -917,6 +917,46 @@
       "acc": 0,
       "xb": false,
       "sd": "",
+      "od": "",
+      "sm": ""
+    },
+    {
+      "t": "IMPERO A/S",
+      "co": "Denmark",
+      "c": "DK",
+      "b": "MONTERRO FUND MANAGEMENT AB",
+      "v": 36.12,
+      "p": 21.3,
+      "tp": "Share purchase agreements and squeeze-out",
+      "at": "Friendly",
+      "d": "14 December 2026",
+      "ec": "21 December 2026",
+      "reg": "No Referral",
+      "own": 0,
+      "irr": 90.0,
+      "acc": 0,
+      "xb": false,
+      "sd": "21 Dec 2026",
+      "od": "",
+      "sm": "29 Dec 2026"
+    },
+    {
+      "t": "ZENICOR MEDICAL SYSTEMS AB",
+      "co": "Sweden",
+      "c": "SE",
+      "b": "BITTIUM OYJ",
+      "v": 3.25,
+      "p": 101.4,
+      "tp": "Public Offer",
+      "at": "Friendly",
+      "d": "15 December 2026",
+      "ec": "5 February 2027",
+      "reg": "No Referral",
+      "own": 0.0,
+      "irr": 47.4,
+      "acc": 90.0,
+      "xb": false,
+      "sd": "5 Feb 2027",
       "od": "",
       "sm": ""
     }
@@ -1240,6 +1280,20 @@
     "EDIL SAN FELICE SPA": {
       "consid": "Cash",
       "sector": "Building & Construction",
+      "ev_ebitda": null,
+      "ev_sales": null,
+      "pe": null
+    },
+    "IMPERO A/S": {
+      "consid": "Cash",
+      "sector": "I.T.",
+      "ev_ebitda": null,
+      "ev_sales": null,
+      "pe": null
+    },
+    "ZENICOR MEDICAL SYSTEMS AB": {
+      "consid": "Cash",
+      "sector": "Healthcare",
       "ev_ebitda": null,
       "ev_sales": null,
       "pe": null
