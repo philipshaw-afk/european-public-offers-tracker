@@ -24,14 +24,6 @@
     "latest": "6 Nov 2026 — The board launched a strategic review with a sale or structural transaction among the options and appointed Redeye as adviser. (Company)"
   },
   {
-    "co": "France",
-    "c": "FR",
-    "name": "Criteo SA",
-    "status": "Speculation",
-    "first": "6 July 2026",
-    "latest": "17 Nov 2026 — AppLovin was reportedly among the parties in talks. Criteo hired an adviser after the earlier approach from Vista Equity Partners and Quinti Capital."
-  },
-  {
     "co": "Spain",
     "c": "ES",
     "name": "Promotora de Informaciones SA (Prisa)",
@@ -48,28 +40,12 @@
     "latest": "4 Dec 2026 — Irenic Capital (almost 10%) is reportedly urging a sale as an alternative to the planned Nasdaq listing. No bidder was named. (Finanz und Wirtschaft)"
   },
   {
-    "co": "Netherlands",
-    "c": "NL",
-    "name": "Corbion NV",
-    "status": "Speculation",
-    "first": "30 October 2026",
-    "latest": "30 Oct 2026 — CVC reportedly made a €1.8bn approach. Lesaffre was also reported to be interested. No public outcome found. (La Lettre)"
-  },
-  {
     "co": "Italy",
     "c": "IT",
     "name": "Mediobanca",
     "status": "Confirmed",
     "first": "3 November 2026",
     "latest": "10 Nov 2026 — Intesa’s mandatory offer depends on completion of its offer for MPS and applicable requirements. Initial MPS acceptances close on 22 Jan 2027 and payment is scheduled for 29 Jan, subject to any extension. (Intesa offer document)"
-  },
-  {
-    "co": "Spain",
-    "c": "ES",
-    "name": "Corporación Acciona Energías Renovables SA",
-    "status": "Speculation",
-    "first": "26 November 2026",
-    "latest": "26 Nov 2026 — Parent Acciona reportedly considered a merger with its listed renewables subsidiary after the third-party sale process failed. (Bloomberg)"
   },
   {
     "co": "France",
@@ -96,28 +72,20 @@
     "latest": "25 Nov 2026 — Banks reportedly pitched up to €11bn of financing to CVC for a possible take-private. No formal bid found. (Bloomberg)"
   },
   {
-    "co": "Germany",
-    "c": "DE",
-    "name": "Deutsche Telekom AG",
-    "status": "Speculation",
-    "first": "21 April 2026",
-    "latest": "4 Nov 2026 — The CEO reportedly still sought German government backing for a T-Mobile US merger after formal offer plans were put on hold. (Handelsblatt)"
-  },
-  {
-    "co": "Luxembourg",
-    "c": "LU",
-    "name": "Banque Internationale à Luxembourg SA",
-    "status": "Speculation",
-    "first": "20 September 2026",
-    "latest": "20 Sep 2026 — Legend was reported to be seeking a buyer for its 90% stake. Luxembourg said it would retain its 10%. No public outcome found. (Financial Times, RTL)"
-  },
-  {
     "co": "Italy",
     "c": "IT",
     "name": "Banco BPM SpA",
     "status": "Confirmed",
     "first": "15 September 2026",
     "latest": "15 Dec 2026 — Banco BPM’s board confirmed the CEO’s mandate for talks on a merger with Crédit Agricole Italia. Its preliminary opinion found a sound industrial rationale and said the proposed terms did not adequately reward other shareholders. Due diligence and internal procedures were expected to follow. (Board statement, press report)"
+  },
+  {
+    "co": "Italy",
+    "c": "IT",
+    "name": "The Italian Sea Group SpA",
+    "status": "Confirmed",
+    "first": "15 September 2026",
+    "latest": "7 Dec 2026 — The board backed a €220m direct sale of the company’s assets to SRI Global, subject to court authorisation and other conditions. (Company announcement)"
   },
   {
     "co": "Germany",
@@ -134,14 +102,6 @@
     "status": "Confirmed",
     "first": "13 October 2026",
     "latest": "26 Nov 2026 — PARKEN was still exploring a full or partial sale of its football operations, including F.C. Copenhagen, and its stadium property. (Interim report)"
-  },
-  {
-    "co": "Finland",
-    "c": "FI",
-    "name": "Tecnotree Corporation",
-    "status": "Watch",
-    "first": "13 July 2026",
-    "latest": "13 Jul 2026 — Canadian party’s non-binding €7.98–€9.12 approach was subject to due diligence. No later outcome found. The separate Resilience offer lapsed. (Approach, Tender outcome)"
   },
   {
     "co": "Italy",
