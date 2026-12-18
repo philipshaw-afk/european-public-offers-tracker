@@ -891,7 +891,7 @@
       "at": "Friendly",
       "d": "15 December 2026",
       "ec": "5 February 2027",
-      "reg": "Cleared",
+      "reg": "No Referral",
       "own": 0.0,
       "irr": 47.4,
       "acc": 90.0,
@@ -1239,23 +1239,23 @@
     "EDIL SAN FELICE SPA": {
       "consid": "Cash",
       "sector": "Building & Construction",
-      "ev_ebitda": null,
-      "ev_sales": null,
-      "pe": null
+      "ev_ebitda": 8.23,
+      "ev_sales": 1.35,
+      "pe": 12.65
     },
     "IMPERO A/S": {
       "consid": "Cash",
       "sector": "I.T.",
-      "ev_ebitda": null,
-      "ev_sales": null,
+      "ev_ebitda": 67.7,
+      "ev_sales": 4.85,
       "pe": null
     },
     "ZENICOR MEDICAL SYSTEMS AB": {
       "consid": "Cash",
       "sector": "Healthcare",
-      "ev_ebitda": null,
-      "ev_sales": null,
-      "pe": null
+      "ev_ebitda": 12.28,
+      "ev_sales": 11.12,
+      "pe": 20.15
     },
     "INFRASTRUTTURE WIRELESS ITALIANE SPA (INWIT)": {
       "consid": "Cash",
