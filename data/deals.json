@@ -361,26 +361,6 @@
       "sm": "20 Nov 2026"
     },
     {
-      "t": "AZKOYEN SA",
-      "co": "Spain",
-      "c": "ES",
-      "b": "OHMNIA ELECTRONICS",
-      "v": 244.0,
-      "p": -14.16,
-      "tp": "Public Offer",
-      "at": "Friendly",
-      "d": "24 July 2026",
-      "ec": "31 December 2026",
-      "reg": "No Referral",
-      "own": 0.0,
-      "irr": 0.0,
-      "acc": 50.0,
-      "xb": false,
-      "sd": "",
-      "od": "",
-      "sm": ""
-    },
-    {
       "t": "SOCIETE FRANCAISE DE CASINOS SA",
       "co": "France",
       "c": "FR",
@@ -1107,13 +1087,6 @@
       "ev_ebitda": 19.25,
       "ev_sales": 18.09,
       "pe": 13.23
-    },
-    "AZKOYEN SA": {
-      "consid": "Cash",
-      "sector": "Electronic & Electrical Equipment",
-      "ev_ebitda": 7.09,
-      "ev_sales": 1.27,
-      "pe": 14.07
     },
     "SOCIETE FRANCAISE DE CASINOS SA": {
       "consid": "Cash",
