@@ -310,5 +310,17 @@
     "sd": "",
     "ec": "",
     "closed": "2026-12-18"
+  },
+  {
+    "t": "ATOM HOTELES SOCIMI SA",
+    "co": "Spain",
+    "c": "ES",
+    "b": "BANKINTER SA",
+    "d": "30 October 2026",
+    "od": "",
+    "sm": "30 Nov 2026",
+    "sd": "18 Dec 2026",
+    "ec": "18 December 2026",
+    "closed": "2026-12-18"
   }
 ]
