@@ -10,7 +10,7 @@
       "tp": "Merger",
       "at": "Friendly",
       "d": "23 February 2025",
-      "ec": "",
+      "ec": "31 March 2027",
       "reg": "Under Review",
       "own": 0.0,
       "irr": 24.0,
@@ -18,7 +18,7 @@
       "xb": false,
       "sd": "",
       "od": "",
-      "sm": "25 Sep 2025"
+      "sm": "25 September 2025"
     },
     {
       "t": "ESSO SOCIETE ANONYME FRANCAISE SA",
@@ -30,7 +30,7 @@
       "tp": "Mandatory",
       "at": "Friendly",
       "d": "28 May 2025",
-      "ec": "",
+      "ec": "31 January 2027",
       "reg": "No Referral",
       "own": 0.0,
       "irr": 82.89,
@@ -117,8 +117,8 @@
       "acc": 75.0,
       "xb": false,
       "sd": "",
-      "od": "21 Jul 2026",
-      "sm": "17 Aug 2026"
+      "od": "21 July 2026",
+      "sm": "17 August 2026"
     },
     {
       "t": "BANCA MONTE DEI PASCHI DI SIENA",
@@ -136,9 +136,9 @@
       "irr": 17.6,
       "acc": 66.67,
       "xb": false,
-      "sd": "29 Jan 2027",
+      "sd": "29 January 2027",
       "od": "",
-      "sm": "29 Oct 2026"
+      "sm": "29 October 2026"
     },
     {
       "t": "SPOTLIGHT GROUP AB",
@@ -157,7 +157,7 @@
       "acc": 90.0,
       "xb": false,
       "sd": "",
-      "od": "24 Jun 2026",
+      "od": "24 June 2026",
       "sm": ""
     },
     {
@@ -166,7 +166,7 @@
       "c": "FR",
       "b": "MICHELE KANG",
       "v": 30.0,
-      "p": null,
+      "p": -91.08,
       "tp": "MBO/MBI",
       "at": "Friendly",
       "d": "23 June 2026",
@@ -197,7 +197,7 @@
       "acc": 50.0,
       "xb": false,
       "sd": "",
-      "od": "6 Aug 2026",
+      "od": "6 August 2026",
       "sm": ""
     },
     {
@@ -256,8 +256,8 @@
       "irr": 28.9,
       "acc": 0,
       "xb": false,
-      "sd": "14 Dec 2026",
-      "od": "6 Nov 2026",
+      "sd": "14 December 2026",
+      "od": "6 November 2026",
       "sm": ""
     },
     {
@@ -277,7 +277,7 @@
       "acc": 50.0,
       "xb": false,
       "sd": "",
-      "od": "27 Aug 2026",
+      "od": "27 August 2026",
       "sm": ""
     },
     {
@@ -297,8 +297,8 @@
       "acc": 66.67,
       "xb": false,
       "sd": "",
-      "od": "31 Aug 2026",
-      "sm": "26 Oct 2026"
+      "od": "31 August 2026",
+      "sm": "26 October 2026"
     },
     {
       "t": "PIERRE ET VACANCES-CENTER PARCS",
@@ -338,7 +338,7 @@
       "xb": false,
       "sd": "",
       "od": "",
-      "sm": "24 Aug 2026"
+      "sm": "24 August 2026"
     },
     {
       "t": "ARGAN SA",
@@ -358,7 +358,7 @@
       "xb": false,
       "sd": "",
       "od": "",
-      "sm": "20 Nov 2026"
+      "sm": "20 November 2026"
     },
     {
       "t": "SOCIETE FRANCAISE DE CASINOS SA",
@@ -398,7 +398,7 @@
       "xb": false,
       "sd": "",
       "od": "",
-      "sm": "30 Nov 2026"
+      "sm": "30 November 2026"
     },
     {
       "t": "MULTICONSULT ASA",
@@ -410,7 +410,7 @@
       "tp": "Public Offer",
       "at": "Friendly",
       "d": "7 September 2026",
-      "ec": "31 December 2026",
+      "ec": "4 January 2027",
       "reg": "No Referral",
       "own": 0.0,
       "irr": 37.0,
@@ -418,7 +418,7 @@
       "xb": false,
       "sd": "",
       "od": "",
-      "sm": "19 Oct 2026"
+      "sm": "19 October 2026"
     },
     {
       "t": "BERENTZEN-GRUPPE AG",
@@ -430,14 +430,14 @@
       "tp": "Public Offer",
       "at": "Friendly",
       "d": "21 September 2026",
-      "ec": "",
+      "ec": "15 January 2027",
       "reg": "No Referral",
-      "own": 26.85,
-      "irr": 0,
+      "own": 29.36,
+      "irr": 52.88,
       "acc": 0,
       "xb": false,
       "sd": "",
-      "od": "23 Oct 2026",
+      "od": "23 October 2026",
       "sm": ""
     },
     {
@@ -456,9 +456,9 @@
       "irr": 0.0,
       "acc": 0,
       "xb": false,
-      "sd": "8 Jan 2027",
-      "od": "5 Nov 2026",
-      "sm": "2 Dec 2026"
+      "sd": "8 January 2027",
+      "od": "5 November 2026",
+      "sm": "2 December 2026"
     },
     {
       "t": "SLEEP CYCLE AB",
@@ -470,15 +470,15 @@
       "tp": "Mandatory",
       "at": "Friendly",
       "d": "9 October 2026",
-      "ec": "",
+      "ec": "26 January 2027",
       "reg": "No Referral",
       "own": 82.0,
       "irr": 0.0,
       "acc": 0,
       "xb": false,
       "sd": "",
-      "od": "",
-      "sm": "11 Nov 2026"
+      "od": "18 December 2026",
+      "sm": "11 November 2026"
     },
     {
       "t": "CHARWOOD ENERGY SA",
@@ -517,7 +517,7 @@
       "acc": 50.0,
       "xb": false,
       "sd": "",
-      "od": "22 Oct 2026",
+      "od": "22 October 2026",
       "sm": ""
     },
     {
@@ -541,26 +541,6 @@
       "sm": ""
     },
     {
-      "t": "ATOM HOTELES SOCIMI SA",
-      "co": "Spain",
-      "c": "ES",
-      "b": "BANKINTER SA",
-      "v": 509.8,
-      "p": -9.77,
-      "tp": "Public Offer",
-      "at": "Friendly",
-      "d": "30 October 2026",
-      "ec": "18 December 2026",
-      "reg": "No Referral",
-      "own": 5.35,
-      "irr": 45.45,
-      "acc": 0,
-      "xb": false,
-      "sd": "18 Dec 2026",
-      "od": "",
-      "sm": "30 Nov 2026"
-    },
-    {
       "t": "MEIER TOBLER GROUP AG",
       "co": "Switzerland",
       "c": "CH",
@@ -577,8 +557,8 @@
       "acc": 80.0,
       "xb": false,
       "sd": "",
-      "od": "4 Nov 2026",
-      "sm": "16 Dec 2026"
+      "od": "4 November 2026",
+      "sm": "16 December 2026"
     },
     {
       "t": "INNOVATIVE-RFK SPA",
@@ -616,8 +596,8 @@
       "irr": 42.0,
       "acc": 90.0,
       "xb": false,
-      "sd": "29 Dec 2026",
-      "od": "19 Nov 2026",
+      "sd": "29 December 2026",
+      "od": "19 November 2026",
       "sm": ""
     },
     {
@@ -636,7 +616,7 @@
       "irr": 38.82,
       "acc": 0,
       "xb": false,
-      "sd": "4 Mar 2027",
+      "sd": "4 March 2027",
       "od": "",
       "sm": ""
     },
@@ -716,15 +696,15 @@
       "irr": 14.15,
       "acc": 90.0,
       "xb": false,
-      "sd": "12 Jan 2027",
-      "od": "7 Dec 2026",
+      "sd": "12 January 2027",
+      "od": "7 December 2026",
       "sm": ""
     },
     {
       "t": "CLARIANE SE",
       "co": "France",
       "c": "FR",
-      "b": "HLD EUROPE SCA/CREDIT AGRICOLE ASSURANCES SA",
+      "b": "HLD EUROPE SCA / CREDIT AGRICOLE ASSURANCES SA",
       "v": 1645.0,
       "p": 38.3,
       "tp": "Mandatory",
@@ -890,15 +870,15 @@
       "tp": "Share purchase agreements and squeeze-out",
       "at": "Friendly",
       "d": "14 December 2026",
-      "ec": "21 December 2026",
+      "ec": "1 February 2027",
       "reg": "No Referral",
-      "own": 0,
+      "own": 0.0,
       "irr": 90.0,
       "acc": 0,
       "xb": false,
-      "sd": "21 Dec 2026",
+      "sd": "21 December 2026",
       "od": "",
-      "sm": "29 Dec 2026"
+      "sm": "29 December 2026"
     },
     {
       "t": "ZENICOR MEDICAL SYSTEMS AB",
@@ -911,12 +891,12 @@
       "at": "Friendly",
       "d": "15 December 2026",
       "ec": "5 February 2027",
-      "reg": "No Referral",
+      "reg": "Cleared",
       "own": 0.0,
       "irr": 47.4,
       "acc": 90.0,
       "xb": false,
-      "sd": "5 Feb 2027",
+      "sd": "5 February 2027",
       "od": "",
       "sm": ""
     },
@@ -932,8 +912,8 @@
       "d": "15 December 2026",
       "ec": "",
       "reg": "No Referral",
-      "own": 0,
-      "irr": 0,
+      "own": 72.09,
+      "irr": 0.0,
       "acc": 0,
       "xb": false,
       "sd": "",
@@ -944,8 +924,8 @@
       "t": "AUBAY SA",
       "co": "France",
       "c": "FR",
-      "b": "CGI INC.",
-      "v": 1003.82688,
+      "b": "CGI INC",
+      "v": 1003.83,
       "p": 42.6,
       "tp": "Public Offer",
       "at": "Friendly",
@@ -1150,13 +1130,6 @@
       "ev_ebitda": 15.34,
       "ev_sales": 5.76,
       "pe": 28.72
-    },
-    "ATOM HOTELES SOCIMI SA": {
-      "consid": "Cash",
-      "sector": "Property",
-      "ev_ebitda": 20.29,
-      "ev_sales": 12.04,
-      "pe": 11.32
     },
     "MEIER TOBLER GROUP AG": {
       "consid": "Cash",
