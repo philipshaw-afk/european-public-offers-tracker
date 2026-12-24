@@ -959,6 +959,26 @@
       "sd": "9 February 2027",
       "od": "11 January 2027",
       "sm": ""
+    },
+    {
+      "t": "KLINGELNBERG AG",
+      "co": "Switzerland",
+      "c": "CH",
+      "b": "HARBORIUM AG",
+      "v": 119.0,
+      "p": 22.0,
+      "tp": "Minority Bid",
+      "at": "Friendly",
+      "d": "22 December 2026",
+      "ec": "1 March 2027",
+      "reg": "No Referral",
+      "own": 67.29,
+      "irr": 0.0,
+      "acc": 90.0,
+      "xb": false,
+      "sd": "23 March 2027",
+      "od": "18 January 2027",
+      "sm": ""
     }
   ],
   "multiples": {
@@ -1294,6 +1314,13 @@
     "WESTPAY AB": {
       "consid": "Cash",
       "sector": "I.T.",
+      "ev_ebitda": null,
+      "ev_sales": null,
+      "pe": null
+    },
+    "KLINGELNBERG AG": {
+      "consid": "Cash",
+      "sector": "Engineering",
       "ev_ebitda": null,
       "ev_sales": null,
       "pe": null
