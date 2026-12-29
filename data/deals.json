@@ -979,6 +979,26 @@
       "sd": "23 March 2027",
       "od": "18 January 2027",
       "sm": ""
+    },
+    {
+      "t": "ELECTRICITE ET EAUX DE MADAGASCAR SA",
+      "co": "France",
+      "c": "FR",
+      "b": "LE CLEZIO INDUSTRIE SAS",
+      "v": 12.337,
+      "p": 15.0,
+      "tp": "Mandatory",
+      "at": "Friendly",
+      "d": "29 December 2026",
+      "ec": "",
+      "reg": "No Referral",
+      "own": 28.35,
+      "irr": 0,
+      "acc": 0,
+      "xb": false,
+      "sd": "",
+      "od": "",
+      "sm": ""
     }
   ],
   "multiples": {
@@ -1321,6 +1341,13 @@
     "KLINGELNBERG AG": {
       "consid": "Cash",
       "sector": "Engineering",
+      "ev_ebitda": null,
+      "ev_sales": null,
+      "pe": null
+    },
+    "ELECTRICITE ET EAUX DE MADAGASCAR SA": {
+      "consid": "Cash",
+      "sector": "Property",
       "ev_ebitda": null,
       "ev_sales": null,
       "pe": null
