@@ -13,6 +13,12 @@
   },
   {
     "d": "23 December 2026",
+    "c": "AT",
+    "t": "Steyr Motors AG",
+    "x": "Acceptances reached 67.36%. Additional period closes on 29 January 2027."
+  },
+  {
+    "d": "23 December 2026",
     "c": "CH",
     "t": "Klingelnberg AG",
     "x": "Harborium AG pre-announced CHF 12.50 cash offer for remaining 32.71%."
@@ -22,6 +28,18 @@
     "c": "SE",
     "t": "Westpay AB",
     "x": "Shift4 announces recommended offer at SEK 2 per share"
+  },
+  {
+    "d": "21 December 2026",
+    "c": "SE",
+    "t": "Bahnhof AB",
+    "x": "Telenor reached 97.7%. Bahnhof’s final trading day is 30 December."
+  },
+  {
+    "d": "21 December 2026",
+    "c": "SE",
+    "t": "Egetis Therapeutics AB",
+    "x": "Offer unconditional after 92.086% tendered. Acceptance extended to 15 January."
   },
   {
     "d": "21 December 2026",
@@ -58,11 +76,5 @@
     "c": "FR",
     "t": "Aubay SA",
     "x": "CGI announced a proposed €80-per-share cash tender offer for Aubay."
-  },
-  {
-    "d": "17 December 2026",
-    "c": "SE",
-    "t": "Bahnhof AB",
-    "x": "Nasdaq approved Bahnhof’s delisting. Last trading day is 30 December 2026."
   }
 ]
