@@ -334,5 +334,17 @@
     "sd": "",
     "ec": "",
     "closed": "2026-12-29"
+  },
+  {
+    "t": "BAHNHOF AB",
+    "co": "Sweden",
+    "c": "SE",
+    "b": "TELENOR ASA",
+    "d": "8 July 2026",
+    "od": "6 November 2026",
+    "sm": "",
+    "sd": "14 December 2026",
+    "ec": "",
+    "closed": "2026-12-30"
   }
 ]
