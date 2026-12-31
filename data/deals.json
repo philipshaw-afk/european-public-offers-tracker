@@ -861,26 +861,6 @@
       "sm": "29 December 2026"
     },
     {
-      "t": "ZENICOR MEDICAL SYSTEMS AB",
-      "co": "Sweden",
-      "c": "SE",
-      "b": "BITTIUM OYJ",
-      "v": 3.25,
-      "p": 101.4,
-      "tp": "Public Offer",
-      "at": "Friendly",
-      "d": "15 December 2026",
-      "ec": "5 February 2027",
-      "reg": "No Referral",
-      "own": 0.0,
-      "irr": 47.4,
-      "acc": 90.0,
-      "xb": false,
-      "sd": "5 February 2027",
-      "od": "",
-      "sm": ""
-    },
-    {
       "t": "INFRASTRUTTURE WIRELESS ITALIANE SPA (INWIT)",
       "co": "Italy",
       "c": "IT",
@@ -1283,19 +1263,12 @@
       "ev_sales": 4.85,
       "pe": null
     },
-    "ZENICOR MEDICAL SYSTEMS AB": {
-      "consid": "Cash",
-      "sector": "Healthcare",
-      "ev_ebitda": 12.28,
-      "ev_sales": 11.12,
-      "pe": 20.15
-    },
     "INFRASTRUTTURE WIRELESS ITALIANE SPA (INWIT)": {
       "consid": "Cash",
       "sector": "Telecoms",
-      "ev_ebitda": null,
-      "ev_sales": null,
-      "pe": null
+      "ev_ebitda": 12.28,
+      "ev_sales": 11.12,
+      "pe": 20.15
     },
     "AUBAY SA": {
       "consid": "Cash",
@@ -1307,9 +1280,9 @@
     "WESTPAY AB": {
       "consid": "Cash",
       "sector": "I.T.",
-      "ev_ebitda": null,
-      "ev_sales": null,
-      "pe": null
+      "ev_ebitda": 13.9,
+      "ev_sales": 2.9,
+      "pe": 58.6
     },
     "KLINGELNBERG AG": {
       "consid": "Cash",
